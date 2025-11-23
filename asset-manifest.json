@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/React-Portfolio/static/css/main.fb665e37.css",
+    "main.js": "/React-Portfolio/static/js/main.ba7f7d60.js",
+    "static/js/453.6264690d.chunk.js": "/React-Portfolio/static/js/453.6264690d.chunk.js",
+    "static/media/logo.svg": "/React-Portfolio/static/media/logo.eaf3c0bc058e0ed6471ba20dc0af6da2.svg",
+    "static/media/nav-icon3.svg": "/React-Portfolio/static/media/nav-icon3.08b285abb8e118b52637efa5d65c5367.svg",
+    "index.html": "/React-Portfolio/index.html",
+    "static/media/nav-icon1.svg": "/React-Portfolio/static/media/nav-icon1.721d5414c26365f117e71d46b6641cb2.svg",
+    "static/media/nav-icon2.svg": "/React-Portfolio/static/media/nav-icon2.178f497aa17b70c42df2a1a8c926ed01.svg",
+    "main.fb665e37.css.map": "/React-Portfolio/static/css/main.fb665e37.css.map",
+    "main.ba7f7d60.js.map": "/React-Portfolio/static/js/main.ba7f7d60.js.map",
+    "453.6264690d.chunk.js.map": "/React-Portfolio/static/js/453.6264690d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.fb665e37.css",
+    "static/js/main.ba7f7d60.js"
+  ]
+}
